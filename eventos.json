@@ -1,0 +1,381 @@
+{
+  "contadorEventos": 2,
+  "eventos": [
+    {
+      "id": 1,
+      "nome": "Yunick",
+      "data": "09/06/2026",
+      "criadoEm": "2026-06-07T16:43:07.245Z",
+      "catalogo": [
+        {
+          "id": 1,
+          "nome": "Agua Tonica PK",
+          "codigo": "",
+          "stock": 75,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 2,
+          "nome": "Belvedere magnum 1,5LT UN",
+          "codigo": "5901041003423",
+          "stock": 18,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 3,
+          "nome": "Belvedere 70cl UN",
+          "codigo": "5901041003003",
+          "stock": 60,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 4,
+          "nome": "Ciroc UN",
+          "codigo": "5010103916738",
+          "stock": 90,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 5,
+          "nome": "Classe Azul UN",
+          "codigo": "81240049105",
+          "stock": 24,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 6,
+          "nome": "Coca Cola 1 LT  PK",
+          "codigo": "5449000054227",
+          "stock": 40,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 7,
+          "nome": "Dom Julio Repousado UN",
+          "codigo": "674545000353",
+          "stock": 30,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 8,
+          "nome": "Dom Perignon Luminous Magnum UN",
+          "codigo": "3185370761517",
+          "stock": 12,
+          "stockMinimo": 2,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 9,
+          "nome": "Dom Perignon Luminous UN",
+          "codigo": "3185370706808",
+          "stock": 18,
+          "stockMinimo": 2,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 10,
+          "nome": "Drambuie UN",
+          "codigo": "5010391100116",
+          "stock": 120,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 11,
+          "nome": "Ginger beer PK",
+          "codigo": "",
+          "stock": 50,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 12,
+          "nome": "Hendricks UN",
+          "codigo": "5010327755014",
+          "stock": 24,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 13,
+          "nome": "Henessy UN",
+          "codigo": "3245990250202",
+          "stock": 30,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 14,
+          "nome": "Jameson UN",
+          "codigo": "5011007003005",
+          "stock": 30,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 15,
+          "nome": "Johnnie walker black label UN",
+          "codigo": "5000267024233",
+          "stock": 60,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 16,
+          "nome": "Johnnie walker dobble black UN",
+          "codigo": "5000267114279",
+          "stock": 24,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 17,
+          "nome": "Johnnie walker red UN",
+          "codigo": "5000267014203",
+          "stock": 60,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 18,
+          "nome": "Licior Beirão UN",
+          "codigo": "5601107101307",
+          "stock": 240,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 19,
+          "nome": "Moet brut magnum UN",
+          "codigo": "3185370015643",
+          "stock": 18,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 20,
+          "nome": "Moet Brut UN",
+          "codigo": "3185370001233",
+          "stock": 36,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 21,
+          "nome": "Moet Ice UN",
+          "codigo": "3185370457054",
+          "stock": 60,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 22,
+          "nome": "Moet Nectar UN",
+          "codigo": "3185370684441",
+          "stock": 24,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 23,
+          "nome": "Moet Nir UN",
+          "codigo": "3185370703401",
+          "stock": 24,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 24,
+          "nome": "Patron Anejo UN",
+          "codigo": "721733000067",
+          "stock": 30,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 25,
+          "nome": "Patron silver UN",
+          "codigo": "721733000043",
+          "stock": 36,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 26,
+          "nome": "Redbull melancia PK",
+          "codigo": "",
+          "stock": 50,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 27,
+          "nome": "Redbull normal PK",
+          "codigo": "",
+          "stock": 25,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 28,
+          "nome": "Redbull tropical PK",
+          "codigo": "",
+          "stock": 50,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 29,
+          "nome": "Redbull zero PK",
+          "codigo": "",
+          "stock": 25,
+          "stockMinimo": 5,
+          "dosesAtivo": false,
+          "dosesPorGarrafa": 0,
+          "precoDose": 0
+        },
+        {
+          "id": 30,
+          "nome": "Rum Captain morgan gold UN",
+          "codigo": "5000299223017",
+          "stock": 90,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 31,
+          "nome": "smirnoff UN",
+          "codigo": "5410316442930",
+          "stock": 300,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 32,
+          "nome": "Tanqueray dry UN",
+          "codigo": "5000281015248",
+          "stock": 240,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 33,
+          "nome": "Tanqueray ten UN",
+          "codigo": "5000281020761",
+          "stock": 18,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 34,
+          "nome": "Tequila José cuervo UN",
+          "codigo": "7501035011304",
+          "stock": 90,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        },
+        {
+          "id": 35,
+          "nome": "Whisky j&b UN",
+          "codigo": "5010103800167",
+          "stock": 120,
+          "stockMinimo": 5,
+          "dosesAtivo": true,
+          "dosesPorGarrafa": 12,
+          "precoDose": 0
+        }
+      ],
+      "locais": [],
+      "pedidos": [],
+      "dias": [
+        {
+          "id": 1,
+          "nome": "Dia 9",
+          "data": "",
+          "criadoEm": "2026-06-07T16:43:07.245Z"
+        }
+      ],
+      "inventarios": [],
+      "transferenciasLocais": [],
+      "contadorPedidos": 1,
+      "contadorCatalogo": 36,
+      "contadorLocais": 1,
+      "contadorDias": 2,
+      "contadorInventarios": 2,
+      "contadorTransferenciasLocais": 1
+    }
+  ]
+}
